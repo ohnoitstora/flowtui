@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "flow-free"
+version = "0.1.0"
+description = "Terminal Flow Free clone built with Textual"
+requires-python = ">=3.11"
+dependencies = ["textual>=0.47.0"]
+
+[project.scripts]
+flow-free = "flow_free.main:main"
